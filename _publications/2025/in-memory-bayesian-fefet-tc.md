@@ -8,7 +8,6 @@ semantic_scholar_id: aa925e3b3e8369cacb763a4d38d4484a95d8bb4b  # live citation c
 abstract: >-
   A multi-bit ferroelectric field-effect transistor (FeFET) based compute-in-memory design that
   accelerates Bayesian inference with high performance and energy efficiency.
-cover:          ""
 authors:
   - Chao Li
   - Xuchu Huang

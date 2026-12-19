@@ -7,7 +7,7 @@ pub_date:       "2024"
 semantic_scholar_id: 3e7455b670405ef41526a61db312013f928d274b
 abstract: >-
   An efficient and compact Bayesian inference engine built on ferroelectric in-memory computing.
-cover:          ""
+cover:          /assets/images/covers/febim.jpg
 authors:
   - Chao Li
   - Zhicheng Xu

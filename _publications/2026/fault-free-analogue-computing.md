@@ -10,7 +10,7 @@ abstract: >-
   any target matrix into two adaptive submatrices programmed onto the analogue hardware, allowing
   optimization to bypass faulty devices. Our memristor-based system achieves a cosine similarity of
   over 99.999% for a discrete Fourier transform matrix despite a 39% device fault rate.
-cover:          ""
+cover:          /assets/images/covers/fault-free.jpg
 authors:
   - Zhicheng Xu
   - Jiawei Liu

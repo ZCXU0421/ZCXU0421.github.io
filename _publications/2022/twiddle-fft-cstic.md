@@ -7,7 +7,6 @@ pub_date:       "2022"
 abstract: >-
   An approximating twiddle-factor coefficient based multiplier that reduces the hardware cost of
   fixed-point FFT implementations.
-cover:          ""
 authors:
   - Songyu Sun
   - Zhicheng Xu

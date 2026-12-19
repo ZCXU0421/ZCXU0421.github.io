@@ -10,7 +10,7 @@ abstract: >-
   variation-enhanced training, and an FeFET-based analog CAM multicore. It reduces the analog CAM
   cell count by up to 99% compared with prior analog-CAM soft-tree designs while staying robust to
   device variation.
-cover:          ""
+cover:          /assets/images/covers/tcad.jpg
 authors:
   - Zhicheng Xu
   - Wenqing Shi

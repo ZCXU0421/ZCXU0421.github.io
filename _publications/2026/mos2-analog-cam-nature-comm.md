@@ -10,7 +10,7 @@ abstract: >-
   device variations. We present a hardware-software co-design using MoS2 flash-based analog
   content-addressable memory with inherent soft boundaries, enabling efficient and trustworthy
   inference with soft tree-based models.
-cover:          ""
+cover:          /assets/images/covers/mos2-cam.jpg
 authors:
   - Bo Wen
   - Guoyun Gao

@@ -6,7 +6,7 @@ pub:            "Design, Automation & Test in Europe Conference (DATE)"
 pub_date:       "2024"
 abstract: >-
   A reconfigurable multi-bit ferroelectric compute-in-memory design for nearest neighbor search.
-cover:          ""
+cover:          /assets/images/covers/ferex.jpg
 authors:
   - Zhicheng Xu
   - Che-Kai Liu

@@ -7,7 +7,7 @@ pub_date:       "2024"
 abstract: >-
   A time-domain content addressable memory utilizing shifted Hamming distance for robust and
   efficient genome sequence analysis.
-cover:          ""
+cover:          /assets/images/covers/shiftcam.jpg
 authors:
   - Peiyi He
   - Ruibin Mao
